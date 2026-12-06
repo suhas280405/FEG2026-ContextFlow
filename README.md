@@ -106,3 +106,8 @@ npm run build
 
 See [`docs/sprint-2`](docs/sprint-2/README.md) for the API, MongoDB replica-set,
 workspace, and local-development commands.
+
+## Hackathon Team
+
+- [Thanush](https://github.com/Thanush-41)
+- [Suhas](https://github.com/suhas280405)
