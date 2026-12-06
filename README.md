@@ -30,6 +30,10 @@ without opening the app. Long-press the Dynamic Island to expand it and reveal
 the same Start/Stop voice control. This background system-surface control
 requires iOS 18 or later.
 
+## Hackathon Team
+
+We secured the runner-up position at the FEG Innovation Hackathon 2026.
+
 ## Install dependencies
 
 ```sh
@@ -106,8 +110,3 @@ npm run build
 
 See [`docs/sprint-2`](docs/sprint-2/README.md) for the API, MongoDB replica-set,
 workspace, and local-development commands.
-
-## Hackathon Team
-
-- [Thanush](https://github.com/Thanush-41)
-- [Suhas](https://github.com/suhas280405)
