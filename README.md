@@ -34,6 +34,8 @@ requires iOS 18 or later.
 
 We secured the runner-up position at the FEG Innovation Hackathon 2026.
 
+![FEG Innovation Hackathon 2026 runner-up team](RAJU4075.JPG)
+
 ## Install dependencies
 
 ```sh
